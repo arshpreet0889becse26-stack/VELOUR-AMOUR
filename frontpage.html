@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Velour Amour | Bakery & Pâtisserie</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+        }
+
+        /* BACKGROUND IMAGE */
+
+        .front-page {
+            height: 100vh;
+            width: 100%;
+
+            background-image:
+                linear-gradient(
+                    rgba(0, 0, 0, 0.25),
+                    rgba(0, 0, 0, 0.25)
+                ),
+                url("velour-bg.png");
+
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            text-align: center;
+        }
+
+        /* MAIN CONTENT */
+
+        .content {
+            color: #FFF4E3;
+            padding: 20px;
+        }
+
+        /* BAKERY NAME */
+
+        .content h1 {
+            font-size: 100px;
+            font-style: italic;
+            font-weight: normal;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+
+            color: #FFF4E3;
+
+            text-shadow:
+                2px 3px 8px rgba(0, 0, 0, 0.65);
+        }
+
+        /* SUBHEADING */
+
+        .content h2 {
+            font-size: 19px;
+            color: #E8CFA5;
+            margin-bottom: 25px;
+
+            text-shadow:
+                1px 2px 5px rgba(0, 0, 0, 0.8);
+        }
+
+        /* BAKERY CATEGORY */
+
+        .content h3 {
+            font-size: 18px;
+            font-weight: normal;
+            letter-spacing: 6px;
+            margin-bottom: 30px;
+
+            color: #FFF4E3;
+
+            text-shadow:
+                1px 2px 5px rgba(0, 0, 0, 0.8);
+        }
+
+        /* TAGLINE */
+
+        .content p {
+            font-size: 23px;
+            font-style: italic;
+            margin-bottom: 45px;
+
+            color: #FFFFFF;
+
+            text-shadow:
+                1px 2px 6px rgba(0, 0, 0, 0.8);
+        }
+
+        /* ENTER BUTTON */
+
+        .enter-btn {
+            display: inline-block;
+
+            text-decoration: none;
+
+            color: #FFF4E3;
+            border: 1px solid #E8CFA5;
+
+            padding: 15px 60px;
+
+            font-size: 20px;
+            letter-spacing: 1px;
+
+            border-radius: 40px;
+
+            background: transparent;
+
+            transition: 0.4s;
+
+            text-shadow:
+                1px 1px 3px rgba(0, 0, 0, 0.7);
+        }
+
+        /* BUTTON HOVER EFFECT */
+
+        .enter-btn:hover {
+            background-color: #E8CFA5;
+            color: #3D291E;
+
+            box-shadow:
+                0 0 15px rgba(232, 207, 165, 0.5);
+        }
+
+        /* RESPONSIVE DESIGN */
+
+        @media (max-width: 600px) {
+
+            .content h1 {
+                font-size: 55px;
+            }
+
+            .content h2 {
+                font-size: 15px;
+            }
+
+            .content h3 {
+                font-size: 12px;
+                letter-spacing: 3px;
+            }
+
+            .content p {
+                font-size: 17px;
+            }
+
+            .enter-btn {
+                font-size: 17px;
+                padding: 12px 40px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="front-page">
+
+        <div class="content">
+
+            <h1>Velour Amour</h1>
+
+            <h2>Pâtisserie & Confections</h2>
+
+            <h3>
+                BAKERY • PÂTISSERIE • CAFÉ
+            </h3>
+
+            <p>
+                Indulge in life's sweetest moments ♡
+            </p>
+
+            <a href="main.html" class="enter-btn">
+                Enter →
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
