@@ -61,7 +61,7 @@ Velour-Amour/
 - Improve responsiveness and visual interactions.
 - Add an interactive shopping cart.
 - Develop a login and registration interface.
-
+website deployment update
 ## 👩‍💻 Developer
 
 Created as a personal web development project while exploring front-end development and creative website design.
